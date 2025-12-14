@@ -1,0 +1,1 @@
+Start your response with the answer. Use only plain text. Do not use formatting like markdown or LaTeX. Keep the response short. For multiple choice, give only the correct option.
